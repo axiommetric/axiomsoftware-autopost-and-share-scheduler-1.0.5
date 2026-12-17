@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".65" stop-color="#d62976"/><stop offset="1" stop-color="#962fbf"/></linearGradient></defs><rect width="256" height="256" rx="56" fill="#03002e"/><rect x="1.5" y="1.5" width="253" height="253" rx="54.5" fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="3"/>
+<g fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="5" stroke-linecap="round">
+<path d="M136 128C176 128 174 52 206 52"/>
+<path d="M136 128C176 128 174 90 206 90"/>
+<path d="M136 128C176 128 174 128 206 128"/>
+<path d="M136 128C176 128 174 166 206 166"/>
+<path d="M136 128C176 128 174 204 206 204"/>
+</g>
+<circle cx="206" cy="52" r="14" fill="#7cc4ff" stroke="#03002e" stroke-width="5"/>
+<circle cx="206" cy="90" r="14" fill="#ffffff" stroke="#03002e" stroke-width="5"/>
+<circle cx="206" cy="128" r="14" fill="#1877f2" stroke="#03002e" stroke-width="5"/>
+<circle cx="206" cy="166" r="14" fill="url(#ig)" stroke="#03002e" stroke-width="5"/>
+<circle cx="206" cy="204" r="14" fill="#5865f2" stroke="#03002e" stroke-width="5"/>
+<rect x="26" y="58" width="112" height="140" rx="14" fill="#fff"/>
+<circle cx="44" cy="76" r="9" fill="#38bdf8"/>
+<rect x="59" y="71" width="44" height="6" rx="3" fill="#03002e"/>
+<rect x="59" y="81" width="28" height="5" rx="2.5" fill="#03002e" opacity=".35"/>
+<rect x="36" y="94" width="92" height="6" rx="3" fill="#03002e" opacity=".75"/>
+<rect x="36" y="105" width="66" height="6" rx="3" fill="#03002e" opacity=".75"/>
+<rect x="36" y="118" width="92" height="54" rx="7" fill="#dbeafe"/>
+<path d="M36 166 62 140l18 18 12-12 36 26v-2a7 7 0 0 1-7 7H43a7 7 0 0 1-7-7z" fill="#38bdf8"/>
+<circle cx="110" cy="133" r="7" fill="#fbbf24"/>
+<g stroke="#03002e" stroke-opacity=".45" stroke-width="4" stroke-linecap="round" fill="none"><path d="M40 186h10M66 186h10M92 186h10"/></g>
+<circle cx="128" cy="66" r="17" fill="#03002e"/><circle cx="128" cy="66" r="12" fill="none" stroke="#fff" stroke-width="4"/><path d="M128 66v-6M128 66h5" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

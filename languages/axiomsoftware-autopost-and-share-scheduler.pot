@@ -1,0 +1,2388 @@
+# Copyright (C) 2026 Joseph Mosley
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: AxiomSoftware Autopost and Share Scheduler 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/axiomsoftware-autopost-and-share-scheduler\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-07T05:13:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: axiomsoftware-autopost-and-share-scheduler\n"
+
+#. Plugin Name of the plugin
+#: axiomsoftware-autopost-and-share-scheduler.php
+#: axiomsoftware-autopost-and-share-scheduler.php:89
+msgid "AxiomSoftware Autopost and Share Scheduler"
+msgstr ""
+
+#. Description of the plugin
+#: axiomsoftware-autopost-and-share-scheduler.php
+msgid "Post to Bluesky, X, Facebook, Instagram and Discord from your WordPress site, now or on a schedule."
+msgstr ""
+
+#. Author of the plugin
+#: axiomsoftware-autopost-and-share-scheduler.php
+msgid "Joseph Mosley"
+msgstr ""
+
+#: axiomsoftware-autopost-and-share-scheduler.php:90
+msgid "This site uses AxiomSoftware Autopost and Share Scheduler to share its posts on social media. It doesn't collect anything from visitors and doesn't add cookies or tracking to the site. When a post is shared, its text, link and picture are sent to the social networks the site owner has connected (such as Bluesky, X, Facebook, Instagram or Discord), under those services' own privacy policies."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:34
+#: includes/admin/class-apss-admin.php:136
+msgid "AxiomSoftware Social"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:35
+#: includes/admin/class-apss-admin.php:68
+#: includes/admin/class-apss-admin.php:120
+msgid "Compose"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:36
+#: includes/admin/class-apss-admin.php:121
+msgid "Queue"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:37
+#: includes/admin/class-apss-admin.php:122
+msgid "Auto-share"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-admin.php:38
+#: includes/admin/class-apss-admin.php:123
+#: includes/admin/class-apss-auto-admin.php:65
+msgid "Hashtags & Placeholders"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:39
+#: includes/admin/class-apss-admin.php:69
+#: includes/admin/class-apss-admin.php:124
+msgid "Connections"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:40
+#: includes/admin/class-apss-admin.php:70
+#: includes/admin/class-apss-admin.php:125
+msgid "Setup"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:41
+#: includes/admin/class-apss-admin.php:126
+msgid "Status"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:88
+msgid "Working…"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:89
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:90
+#: includes/admin/class-apss-admin.php:473
+msgid "Type a message first."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:91
+msgid "View post"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:92
+msgid "Which Page should this site post to?"
+msgstr ""
+
+#. translators: %s: Instagram username
+#: includes/admin/class-apss-admin.php:94
+#, php-format
+msgid "Instagram: @%s"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:95
+msgid "no Instagram linked"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:96
+msgid "Connect this Page"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:174
+msgid "Bluesky handle"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:174
+msgid "The name after the @ on your profile, like yourname.bsky.social (or your own domain if you use one)."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:175
+msgid "App password"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:175
+msgid "Not your normal Bluesky password: a special one you create just for this site. It looks like xxxx-xxxx-xxxx-xxxx."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:176
+msgid "Server (advanced)"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:176
+msgid "Leave as https://bsky.social unless you run your own Bluesky server."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:179
+msgid "API Key"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:179
+msgid "Also called \"Consumer Key\"."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:180
+msgid "API Key Secret"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:180
+msgid "Also called \"Consumer Secret\"."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:181
+msgid "Access Token"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:181
+msgid "Starts with numbers and a dash."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:182
+msgid "Access Token Secret"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:182
+msgid "Make the Access Token and Secret after setting the app to \"Read and write\"."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:185
+msgid "App ID"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:185
+msgid "From your Meta app: App settings → Basic."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:186
+msgid "App Secret"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:186
+msgid "Same page, click \"Show\" next to App secret."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:189
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:189
+msgid "The address Discord gives you when you create a webhook for a channel. It starts with https://discord.com/api/webhooks/"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:190
+msgid "Post as (optional)"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:190
+msgid "The name shown on posts. Leave blank to use the webhook's name."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:203
+#: includes/admin/class-apss-admin.php:360
+msgid "Facebook & Instagram"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:223
+msgid "Saved — leave blank to keep it"
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:241
+#, php-format
+msgid "Test %s"
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:244
+#, php-format
+msgid "Send a test post to %s"
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:245
+msgid "This really posts to your account, so you can see it worked. You can delete it afterwards."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:250
+msgid "Instagram posts need a picture, so the test post uses a simple picture with your site's name."
+msgstr ""
+
+#. translators: %s: site name
+#: includes/admin/class-apss-admin.php:252
+#, php-format
+msgid "Testing posting from %s 👋"
+msgstr ""
+
+#. translators: %s: site name
+#: includes/admin/class-apss-admin.php:253
+msgid "Post it"
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:266
+#, php-format
+msgid "Remove the %s connection? The saved details are deleted from this site."
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:266
+msgid "Disconnect"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-admin.php:275
+#, php-format
+msgid "Connect the places you want to post to. New to this? The <a href=\"%s\">Setup</a> tab walks you through each one, step by step. You only do it once."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:287
+#: includes/admin/guide.php:78
+msgid "Connected"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:287
+msgid "Not connected"
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:289
+#, php-format
+msgid "How to connect %s (step by step)"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:300
+#: includes/admin/class-apss-admin.php:339
+msgid "Save"
+msgstr ""
+
+#. translators: %s: Page name
+#: includes/admin/class-apss-admin.php:327
+#, php-format
+msgid "Facebook Page: %s"
+msgstr ""
+
+#. translators: %s: Instagram username
+#: includes/admin/class-apss-admin.php:328
+#, php-format
+msgid "Instagram: %s"
+msgstr ""
+
+#. translators: %s: Instagram username
+#: includes/admin/class-apss-admin.php:328
+msgid "Instagram: not linked to this Page"
+msgstr ""
+
+#. translators: %s: Instagram username
+#: includes/admin/class-apss-admin.php:328
+msgid "how to link it"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:333
+msgid "Your Meta app"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:344
+msgid "Change Page or reconnect"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:344
+msgid "Connect your Page"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:346
+#: includes/platforms/class-apss-meta.php:72
+msgid "Save your App ID and App Secret first."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-admin.php:348
+#, php-format
+msgid "Paste the token you made in Meta's Graph API Explorer (<a href=\"%s\">how</a>). It only lasts about an hour, so paste it right away."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:350
+msgid "Find my Pages"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:368
+#: includes/admin/class-apss-admin.php:420
+#: includes/admin/class-apss-admin.php:438
+#: includes/admin/class-apss-admin.php:446
+#: includes/admin/class-apss-admin.php:454
+#: includes/admin/class-apss-compose.php:80
+#: includes/admin/class-apss-compose.php:273
+#: includes/admin/class-apss-compose.php:375
+#: includes/admin/class-apss-compose.php:500
+msgid "Not allowed."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:391
+msgid "That doesn't look like a Discord webhook URL. It should start with https://discord.com/api/webhooks/ — copy it again with the \"Copy Webhook URL\" button in Discord."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:394
+msgid "The App ID is only numbers. Copy it from your Meta app's Settings → Basic page."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:399
+msgid "Meta app saved. Next: paste a token from Graph API Explorer in step 2."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:399
+msgid "Saved, but the App ID or App Secret is still missing."
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:405
+#, php-format
+msgid "%s saved, but some details are still missing."
+msgstr ""
+
+#. translators: 1: platform, 2: error
+#: includes/admin/class-apss-admin.php:410
+#, php-format
+msgid "%1$s saved, but the connection test failed: %2$s"
+msgstr ""
+
+#. translators: 1: platform, 2: result
+#: includes/admin/class-apss-admin.php:413
+#, php-format
+msgid "%1$s connected. %2$s"
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/class-apss-admin.php:433
+#, php-format
+msgid "%s disconnected."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:458
+#: includes/class-apss-platforms.php:76
+msgid "Unknown platform."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:481
+msgid "Posted!"
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:498
+msgid "Everything this plugin needs to post on time. Anything red tells you how to fix it."
+msgstr ""
+
+#: includes/admin/class-apss-admin.php:510
+msgid "Run checks again (including the internet connection)"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:44
+msgid "Share your new WordPress posts automatically. When you publish, the post is added to the Queue and goes out a few minutes later with its title, a short summary and the link."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:51
+msgid "Share new posts automatically"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:52
+msgid "Turn this off to stop all auto-sharing. You can still share any post by hand with \"Share now\"."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:56
+msgid "What the post says"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:59
+msgid "The words in {curly brackets} are filled in from your post. The link to the post is added at the end by itself."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-auto-admin.php:65
+#, php-format
+msgid "Your hashtag groups {#name} and saved text {name} work here too. %s"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:69
+#: includes/admin/class-apss-compose.php:220
+msgid "Different text for a platform (optional)"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:70
+msgid "Leave a box empty to use the text above. For example, a shorter one for X, or one with hashtags for Instagram."
+msgstr ""
+
+#. translators: %d: characters
+#: includes/admin/class-apss-auto-admin.php:73
+#, php-format
+msgid "up to %d characters"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:80
+msgid "Picture"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:81
+msgid "Link preview card (recommended)"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:82
+msgid "Shows the post's picture, title and link in a box people can click. Best for getting visitors to your site."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:83
+msgid "Featured image as a picture post"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:84
+msgid "Posts the featured image full size, with the link in the text. Pictures get noticed more, but fewer people click through."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:85
+msgid "Instagram always uses the featured image. Posts without one are skipped on Instagram."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:91
+msgid "Share to"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:93
+msgid "Nothing is connected yet."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:93
+#: includes/admin/class-apss-compose.php:149
+msgid "Show me how"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:97
+#: includes/admin/class-apss-compose.php:242
+msgid "costs credits"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:103
+msgid "What gets shared"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:111
+msgid "Categories"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:112
+msgid "All categories"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:113
+msgid "Only these:"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:114
+msgid "All except these:"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:124
+msgid "Each new post"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:125
+msgid "Is shared unless I say not to"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:126
+msgid "Is only shared when I tick \"Share\""
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:127
+msgid "Each post has a \"Share on social\" box in the editor where you can choose."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:131
+msgid "Wait before sharing"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:132
+msgid "minutes"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:133
+msgid "Gives you time to fix a typo after you publish. Changes you make in that time are included."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:136
+msgid "Save auto-share settings"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:154
+#: includes/admin/class-apss-auto-admin.php:294
+#: includes/admin/class-apss-tags-admin.php:208
+msgid "Sorry, you can't do that."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:159
+msgid "Saved. New posts will be shared automatically."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:159
+msgid "Saved. Auto-share is off."
+msgstr ""
+
+#. translators: %s: placeholders
+#: includes/admin/class-apss-auto-admin.php:163
+#, php-format
+msgid "Saved, but these placeholders don't exist and will show as typed: %s. Check the spelling on the Hashtags & Placeholders page."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:165
+msgid "Saved, but nothing is ticked under \"What gets shared\", so nothing will be auto-shared."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:183
+msgid "Share on social"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:201
+msgid "When this is published:"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:203
+msgid "Share it (default)"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:203
+msgid "Don't share it (default)"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:204
+msgid "Don't share it"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:204
+msgid "Share it"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-auto-admin.php:207
+#, php-format
+msgid "Auto-share is off. %s"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-auto-admin.php:207
+msgid "Turn it on"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:211
+msgid "Your own text (optional)"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:214
+msgid "Leave empty to use the auto-share text. {title} and {excerpt} work here too. The link is added for you."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:220
+msgid "Share this post now? (Save any changes first.)"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:220
+#: includes/admin/class-apss-auto-admin.php:285
+msgid "Share now"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:229
+msgid "See it in the Queue"
+msgstr ""
+
+#. translators: 1: time, 2: link
+#: includes/admin/class-apss-auto-admin.php:233
+#, php-format
+msgid "⏳ Will be shared at %1$s. %2$s"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:235
+msgid "⏳ Sharing now…"
+msgstr ""
+
+#. translators: 1: time, 2: link
+#: includes/admin/class-apss-auto-admin.php:238
+#, php-format
+msgid "✅ Shared %1$s. %2$s"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-auto-admin.php:241
+#, php-format
+msgid "⚠️ Shared to some places, not all. %s"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/class-apss-auto-admin.php:244
+#, php-format
+msgid "❌ Sharing didn't work. %s"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:246
+msgid "Not shared."
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:285
+msgid "Share this post now?"
+msgstr ""
+
+#: includes/admin/class-apss-auto-admin.php:323
+msgid "Open the Queue"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:51
+msgid "Choose a picture"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:52
+msgid "Use this picture"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:53
+#: includes/admin/class-apss-compose.php:260
+#: includes/admin/class-apss-compose.php:482
+msgid "Post now"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:54
+#: includes/admin/class-apss-compose.php:260
+msgid "Schedule post"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:55
+#: includes/admin/class-apss-compose.php:260
+#: includes/admin/class-apss-tags-admin.php:153
+msgid "Save changes"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:56
+#: includes/admin/class-apss-compose.php:243
+msgid "needs a picture"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:57
+msgid "Post this now to the places you ticked?"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:146
+msgid "Connect a place to post to first"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:147
+msgid "Nothing is connected yet. It only takes a few minutes, and the Setup tab shows every step."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:151
+msgid "Ask your site's administrator to connect your social accounts."
+msgstr ""
+
+#. translators: %s: date
+#: includes/admin/class-apss-compose.php:166
+#, php-format
+msgid "Editing a scheduled post. %s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/admin/class-apss-compose.php:166
+msgid "Back to the queue"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:169
+msgid "What do you want to say?"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:170
+msgid "Write your post here…"
+msgstr ""
+
+#. translators: 1: examples, 2: link
+#: includes/admin/class-apss-compose.php:182
+#, php-format
+msgid "You can use placeholders like %1$s. %2$s"
+msgstr ""
+
+#. translators: 1: examples, 2: link
+#: includes/admin/class-apss-compose.php:182
+msgid "See them all, or add hashtag groups"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:188
+msgid "Link (optional)"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:192
+msgid "or pick one of your posts:"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:194
+msgid "— Choose —"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:201
+msgid "The link is added to the end of your post. Facebook and Bluesky show it as a preview card when there's no picture. Instagram can't show clickable links, so it's left off there."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:205
+msgid "Picture (optional)"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:209
+msgid "Remove picture"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:211
+msgid "Change picture"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:211
+msgid "Add a picture"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:213
+msgid "Describe the picture (alt text)"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:214
+msgid "For people using screen readers. Leave blank to use the Media Library description."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:216
+msgid "Big pictures are resized automatically to fit each platform."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:221
+msgid "Leave a box empty to use the main text. Handy when X's 280 characters is too short for what you wrote."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:238
+msgid "Post to"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:246
+msgid "Connect"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:246
+msgid "not connected"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:252
+msgid "When"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:253
+msgid "Right now"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:254
+msgid "Schedule for later"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:256
+msgid "Date"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:257
+msgid "Time"
+msgstr ""
+
+#. translators: %s: time zone
+#: includes/admin/class-apss-compose.php:258
+#, php-format
+msgid "Your site's time zone: %s"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:262
+msgid "Cancel editing"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:305
+msgid "Pick a date and time for the post."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:309
+msgid "That time has already passed. Pick a time in the future, or choose \"Right now\"."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/admin/class-apss-compose.php:329
+#, php-format
+msgid "Changes saved. It goes out %s."
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/admin/class-apss-compose.php:329
+#, php-format
+msgid "Scheduled for %s."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:335
+msgid "Something went wrong."
+msgstr ""
+
+#. translators: %s: list of platforms
+#: includes/admin/class-apss-compose.php:352
+#, php-format
+msgid "Posted to %s."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:354
+msgid "Will try again in 10 minutes —"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:354
+msgid "Didn't work —"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:388
+msgid "Coming up"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:389
+msgid "History"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:391
+msgid "Write a new post"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:394
+msgid "Nothing scheduled. Posts you schedule on the Compose tab wait here until it's their time."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:394
+msgid "Nothing posted yet."
+msgstr ""
+
+#. translators: %d: days
+#: includes/admin/class-apss-compose.php:409
+#, php-format
+msgid "History is kept for %d days."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:417
+msgid "Scheduled"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:418
+msgid "Sending…"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:419
+msgid "Posted"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:420
+msgid "Partly posted"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:421
+msgid "Didn't post"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:422
+msgid "Cancelled"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:444
+msgid "Trying again"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:459
+msgid "View"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:461
+msgid "will be skipped (no featured image)"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:469
+msgid "Auto-share: the text is read from the post when it goes out, so edits to the post are included."
+msgstr ""
+
+#. translators: %s: post title
+#: includes/admin/class-apss-compose.php:472
+#, php-format
+msgid "Shared from: %s"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:478
+msgid "Change the text in the post's \"Share on social\" box"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:478
+#: includes/admin/class-apss-compose.php:480
+msgid "Edit"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:482
+msgid "Post this now?"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:483
+msgid "Cancel this post? It won't go out."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:483
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:486
+msgid "Try again"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:488
+msgid "Use again"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:489
+msgid "Remove this from the history? (It isn't deleted from the social sites.)"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:489
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:510
+#: includes/admin/class-apss-compose.php:514
+msgid "That post isn't waiting any more."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:514
+msgid "Cancelled. It's in History if you want to use it again."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:521
+msgid "There's nothing to try again for that post."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:525
+msgid "Removed from the history."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:525
+msgid "Couldn't remove that one."
+msgstr ""
+
+#: includes/admin/class-apss-compose.php:528
+msgid "Unknown action."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:26
+msgid "Click to copy"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:26
+msgid "Copied"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:38
+msgid "Placeholders are words in {curly brackets} that are swapped for something else when your post goes out. Type them into any post on the Compose tab, in your Auto-share text, or in a post's \"Share on social\" box. Click one to copy it."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:42
+msgid "Hashtag groups"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:43
+msgid "Save hashtags you use a lot under one name. Type {#name} in a post and all of them are added, or just a few picked at random so your posts don't all look the same."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:46
+msgid "No hashtag groups yet. Add your first one below."
+msgstr ""
+
+#. translators: 1: number used, 2: total
+#: includes/admin/class-apss-tags-admin.php:53
+#, php-format
+msgid "%1$d random of %2$d"
+msgstr ""
+
+#. translators: %d: number
+#: includes/admin/class-apss-tags-admin.php:53
+#, php-format
+msgid "%d hashtag"
+msgid_plural "%d hashtags"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number
+#: includes/admin/class-apss-tags-admin.php:54
+#: includes/admin/class-apss-tags-admin.php:78
+msgid "Change"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:61
+msgid "+ Add a hashtag group"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:67
+msgid "Saved text"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:68
+msgid "Text you add to lots of posts, like a sign-off (\"Follow us for more!\") or your store hours. Type {name} and it's filled in. Change it here once and every post that uses it changes too."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:71
+msgid "No saved text yet."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:85
+msgid "+ Add saved text"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:92
+msgid "Built-in placeholders"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:95
+msgid "Work everywhere"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:103
+msgid "For sharing your WordPress posts"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:104
+msgid "In Auto-share text and the \"Share on social\" box."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:113
+msgid "Example"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:114
+msgid "You write:"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:115
+msgid "It goes out as:"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:153
+msgid "Add it"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:155
+msgid "Delete"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:167
+#: includes/admin/class-apss-tags-admin.php:194
+msgid "Name"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:168
+msgid "e.g. news"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:169
+#: includes/admin/class-apss-tags-admin.php:196
+msgid "You'll type:"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:172
+msgid "Hashtags"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:174
+msgid "Separate them with spaces or commas. The # is added if you leave it off. Spaces and symbols can't be used inside a hashtag, so #Fall Menu becomes #Fall #Menu — write #FallMenu instead."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:177
+msgid "Use"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:179
+msgid "All of them, every time"
+msgstr ""
+
+#. translators: %d: number
+#: includes/admin/class-apss-tags-admin.php:181
+#, php-format
+msgid "%d picked at random"
+msgid_plural "%d picked at random"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/admin/class-apss-tags-admin.php:186
+msgid "Delete this hashtag group? Posts that still use it will show the placeholder as typed."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:195
+msgid "e.g. signature"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:199
+msgid "Text"
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:203
+msgid "Delete this saved text? Posts that still use it will show the placeholder as typed."
+msgstr ""
+
+#: includes/admin/class-apss-tags-admin.php:218
+msgid "Deleted."
+msgstr ""
+
+#. translators: %s: placeholder
+#: includes/admin/class-apss-tags-admin.php:222
+#, php-format
+msgid "Saved. Type %s in a post to use it."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:50
+#: includes/admin/class-apss-upsell.php:54
+msgid "Go Pro"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:61
+msgid "Content tags"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:61
+msgid "Create your own tags, mark your posts with them, and choose what gets shared, and where, just by tag."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:62
+msgid "Post builder"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:62
+msgid "Pick placeholders and hashtag groups from drop-down menus to drop them into your post. No curly brackets to remember."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:63
+msgid "Re-share your best posts"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:63
+msgid "Older posts that are still useful get shared again on a schedule you set."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:64
+msgid "Image cards"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:64
+msgid "Share images made for you from the post's title and picture, in your own colors."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:65
+msgid "Calendar"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:65
+msgid "See your month at a glance and drag a post to a new day to reschedule it."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:66
+msgid "Approvals"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:66
+msgid "Writers line posts up, and nothing goes out until an editor approves it."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:67
+msgid "Sharing rules"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:67
+msgid "Different text, hashtags or platforms for each category."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:68
+msgid "Post stats"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:68
+msgid "See which posts brought the most clicks back to your site."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:82
+msgid "AxiomSoftware Autopost and Share Scheduler Pro"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:83
+msgid "Let it do even more of the work for you"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:84
+msgid "Everything you use now stays free. Pro is an add-on that adds the tools below, and your settings and scheduled posts stay exactly as they are."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:86
+msgid "See Pro and pricing"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:89
+msgid "One-time payment, lifetime updates"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:90
+msgid "One license per website"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:91
+msgid "30-day money-back guarantee"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:96
+msgid "What Pro adds"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:108
+msgid "How upgrading works"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:110
+msgid "Buy Pro on our website. You can download it right away, and your license key is emailed to you."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:111
+msgid "In WordPress, go to Plugins → Add New → Upload Plugin, choose the Pro file and click Activate. Keep this free plugin installed."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:112
+msgid "Enter your license key when Pro asks for it, so it can update itself like any other plugin."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:123
+msgid "Want to see your posts on a calendar and drag them to a new day? That's in Pro."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:124
+msgid "Pro can also re-share your best older posts on a schedule, and use different rules for each category."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:125
+msgid "Pro's post builder lets you insert these from drop-down menus while you write."
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:143
+msgid "Pro"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:146
+msgid "Learn more"
+msgstr ""
+
+#: includes/admin/class-apss-upsell.php:148
+msgid "Don't show this again"
+msgstr ""
+
+#: includes/admin/guide.php:44
+#: includes/admin/guide.php:311
+msgid "Posting on time"
+msgstr ""
+
+#: includes/admin/guide.php:48
+#: includes/admin/guide.php:329
+msgid "Troubleshooting"
+msgstr ""
+
+#: includes/admin/guide.php:68
+msgid "Setup steps"
+msgstr ""
+
+#: includes/admin/guide.php:99
+msgid "What you need"
+msgstr ""
+
+#. translators: %s: platform
+#: includes/admin/guide.php:126
+#, php-format
+msgid "Go to the %s connection"
+msgstr ""
+
+#: includes/admin/guide.php:127
+msgid "Already connected"
+msgstr ""
+
+#: includes/admin/guide.php:149
+#: includes/admin/guide.php:222
+#: includes/admin/guide.php:260
+#: includes/admin/guide.php:290
+msgid "Free"
+msgstr ""
+
+#: includes/admin/guide.php:149
+msgid "About 3 minutes"
+msgstr ""
+
+#: includes/admin/guide.php:150
+msgid "A Bluesky account. Instead of your real password, Bluesky lets you make an <strong>app password</strong> just for this site. It can post for you, but it can't change your password or delete your account, and you can cancel it any time."
+msgstr ""
+
+#: includes/admin/guide.php:153
+msgid "Go to <a href=\"https://bsky.app\" target=\"_blank\" rel=\"noopener\">bsky.app</a> and sign in."
+msgstr ""
+
+#: includes/admin/guide.php:154
+msgid "Click <strong>Settings</strong> — the gear in the menu on the left. (On a phone, tap your profile picture first.)"
+msgstr ""
+
+#: includes/admin/guide.php:155
+msgid "Click <strong>Privacy and security</strong>, then <strong>App passwords</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:156
+msgid "Click <strong>Add App Password</strong>. Give it a name you'll recognize, like <em>My website</em>. Leave \"Allow access to your direct messages\" turned <strong>off</strong> — it isn't needed."
+msgstr ""
+
+#: includes/admin/guide.php:157
+msgid "Bluesky shows a password that looks like <code>abcd-efgh-ijkl-mnop</code>. <strong>Copy it now</strong> — Bluesky only shows it once. (Lost it? Just make another one.)"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:159
+#, php-format
+msgid "Come back here and open the <a href=\"%s\">Connections</a> tab. In the Bluesky box, type your <strong>handle</strong> — the name after the @ on your profile, like <code>yourname.bsky.social</code> — and paste the app password."
+msgstr ""
+
+#: includes/admin/guide.php:160
+msgid "Click <strong>Save</strong>. The plugin signs in right away and tells you if it worked."
+msgstr ""
+
+#: includes/admin/guide.php:161
+msgid "To be sure, open <strong>Send a test post</strong> and click <strong>Post it</strong>, then look at your Bluesky profile. Done!"
+msgstr ""
+
+#: includes/admin/guide.php:164
+msgid "<strong>Good to know:</strong> Bluesky posts can be up to 300 characters. To stop this site posting, click <strong>Disconnect</strong>, or delete the app password in Bluesky (Settings → Privacy and security → App passwords)."
+msgstr ""
+
+#: includes/admin/guide.php:171
+msgid "Costs money"
+msgstr ""
+
+#: includes/admin/guide.php:171
+#: includes/admin/guide.php:222
+msgid "About 15 minutes"
+msgstr ""
+
+#: includes/admin/guide.php:174
+msgid "How X charges"
+msgstr ""
+
+#: includes/admin/guide.php:175
+msgid "X doesn't let websites post for free. You buy credits from X ahead of time, and every post this site makes takes a little from them. This plugin never charges you anything — the money goes to X."
+msgstr ""
+
+#: includes/admin/guide.php:177
+msgid "At the time of writing, a normal post costs about 1.5 cents, and a post with a link costs about 20 cents. X sets and changes these prices — check the current prices in the X developer console."
+msgstr ""
+
+#: includes/admin/guide.php:178
+msgid "Start small (for example $5) and see how fast it goes. The console shows your balance and what each day cost."
+msgstr ""
+
+#: includes/admin/guide.php:179
+msgid "If your credits run out, posts to X stop (the plugin tells you why) and everything else keeps working. Add credits and X posting starts again."
+msgstr ""
+
+#: includes/admin/guide.php:183
+msgid "The X account you want to post from, and a payment card for X credits. Setting up takes four \"keys\" — long codes that let this site post as you. You'll copy all four into the X box on the Connections tab."
+msgstr ""
+
+#: includes/admin/guide.php:184
+msgid "Part 1: Make a developer app"
+msgstr ""
+
+#: includes/admin/guide.php:187
+msgid "Go to <a href=\"https://console.x.com\" target=\"_blank\" rel=\"noopener\">console.x.com</a> and sign in with the X account you want this site to post as."
+msgstr ""
+
+#: includes/admin/guide.php:188
+msgid "If it's your first time, X asks you to accept the <strong>Developer Agreement</strong> and describe what you'll do. Something simple is fine: <em>\"Posting updates from my own website to my own X account.\"</em>"
+msgstr ""
+
+#: includes/admin/guide.php:189
+msgid "Add credits: find <strong>Billing</strong> or <strong>Credits</strong> in the console menu and buy a small amount to start."
+msgstr ""
+
+#: includes/admin/guide.php:190
+msgid "Click <strong>Create App</strong> (or <strong>New App</strong>). Name it after your site and add a short description."
+msgstr ""
+
+#: includes/admin/guide.php:193
+msgid "Part 2: Let the app post (Read and write)"
+msgstr ""
+
+#: includes/admin/guide.php:196
+msgid "Open your new app and find <strong>User authentication settings</strong>. Click <strong>Set up</strong> (or <strong>Edit</strong>)."
+msgstr ""
+
+#: includes/admin/guide.php:197
+msgid "Under <strong>App permissions</strong>, pick <strong>Read and write</strong>. (Not \"Read only\" — then it can't post.)"
+msgstr ""
+
+#: includes/admin/guide.php:198
+msgid "Under <strong>Type of App</strong>, pick <strong>Web App, Automated App or Bot</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:199
+msgid "X asks for a <strong>Callback URI</strong> and a <strong>Website URL</strong>. This plugin doesn't use them, but X wants something there — paste your site's address into both:"
+msgstr ""
+
+#: includes/admin/guide.php:200
+msgid "Click <strong>Save</strong>. If X shows you a \"Client ID\" and \"Client Secret\", you can close that — they're not needed here."
+msgstr ""
+
+#: includes/admin/guide.php:203
+msgid "Part 3: Copy the four keys"
+msgstr ""
+
+#: includes/admin/guide.php:206
+msgid "In your app, open <strong>Keys and tokens</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:207
+msgid "Under <strong>API Key and Secret</strong> (sometimes \"Consumer Keys\"), click <strong>Generate</strong> or <strong>Regenerate</strong>. Copy the <strong>API Key</strong> and the <strong>API Key Secret</strong> somewhere safe right away — X only shows them once."
+msgstr ""
+
+#: includes/admin/guide.php:208
+msgid "Under <strong>Access Token and Secret</strong>, click <strong>Generate</strong>. Copy the <strong>Access Token</strong> and the <strong>Access Token Secret</strong>. It should say they were created with <strong>Read and Write</strong> permissions. If it says \"Read\", go back to Part 2, then generate them again."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:210
+#, php-format
+msgid "Open the <a href=\"%s\">Connections</a> tab, paste the four keys into the X box (each into its own field), and click <strong>Save</strong>. The plugin checks them right away."
+msgstr ""
+
+#: includes/admin/guide.php:211
+msgid "Want to be sure? Use <strong>Send a test post to X</strong>. (It uses one post's worth of credits.)"
+msgstr ""
+
+#: includes/admin/guide.php:214
+msgid "<strong>Can't find a button?</strong> X changes its developer console often, so names can differ a little. Look for the same words: \"Read and write\", \"Keys and tokens\", \"Access Token and Secret\"."
+msgstr ""
+
+#: includes/admin/guide.php:215
+msgid "<strong>Keep the keys private</strong> — anyone with all four can post as you. If they ever leak, click Regenerate in the X console and paste the new ones here."
+msgstr ""
+
+#: includes/admin/guide.php:223
+msgid "A <strong>Facebook Page</strong> (not a personal profile — Facebook doesn't let sites post to personal profiles), and the Facebook account that manages that Page. You'll make a free \"Meta app\": it's just a key that belongs to you. It doesn't need to be approved or published."
+msgstr ""
+
+#: includes/admin/guide.php:224
+msgid "Part 1: Make your Meta app"
+msgstr ""
+
+#: includes/admin/guide.php:227
+msgid "Go to <a href=\"https://developers.facebook.com\" target=\"_blank\" rel=\"noopener\">developers.facebook.com</a> and log in with the Facebook account that manages your Page. First time? Click <strong>Get Started</strong> and follow the prompts to register as a developer (it's free; Facebook may ask to confirm your phone or email)."
+msgstr ""
+
+#: includes/admin/guide.php:228
+msgid "Click <strong>My Apps</strong>, then <strong>Create App</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:229
+msgid "Type an <strong>app name</strong> (your site's name is fine) and your email, then click <strong>Next</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:230
+msgid "Facebook asks what the app is for (<strong>use cases</strong>). Tick <strong>Manage everything on your Page</strong>. If you'll post to Instagram too, also tick the Instagram one (<strong>Manage messaging & content on Instagram</strong>). Click <strong>Next</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:231
+msgid "If it asks about a <strong>business portfolio</strong>, you can pick <strong>I don't want to connect a business portfolio yet</strong>. Click <strong>Next</strong>, then <strong>Create app</strong> (Facebook may ask for your password)."
+msgstr ""
+
+#: includes/admin/guide.php:232
+msgid "In your app's menu on the left, open <strong>App settings</strong> → <strong>Basic</strong>. You'll see the <strong>App ID</strong> (only numbers) and <strong>App secret</strong> (click <strong>Show</strong>)."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:234
+#, php-format
+msgid "Open the <a href=\"%s\">Connections</a> tab. In the Facebook & Instagram box, step 1, paste the App ID and App secret and click <strong>Save</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:237
+msgid "Your app can stay in <strong>Development</strong> mode. Because you're the app's owner and your Page's admin, you don't need Meta's \"App Review\" to post to your own Page."
+msgstr ""
+
+#: includes/admin/guide.php:238
+msgid "Part 2: Get a token and connect your Page"
+msgstr ""
+
+#: includes/admin/guide.php:239
+msgid "A token is a long code that proves you said this site may post. You make it in a Meta tool called Graph API Explorer, then paste it here once. The plugin swaps it for one that doesn't expire."
+msgstr ""
+
+#: includes/admin/guide.php:242
+msgid "Open <a href=\"https://developers.facebook.com/tools/explorer/\" target=\"_blank\" rel=\"noopener\">Graph API Explorer</a> (logged in as the same Facebook account)."
+msgstr ""
+
+#: includes/admin/guide.php:243
+msgid "On the right, under <strong>Meta App</strong>, choose the app you just made."
+msgstr ""
+
+#: includes/admin/guide.php:244
+msgid "Under <strong>User or Page</strong>, choose <strong>User Token</strong> (or \"Get User Access Token\")."
+msgstr ""
+
+#: includes/admin/guide.php:245
+msgid "Under <strong>Permissions</strong>, add each of these (type the name and click it):"
+msgstr ""
+
+#: includes/admin/guide.php:245
+msgid "(for Instagram)"
+msgstr ""
+
+#: includes/admin/guide.php:246
+msgid "Click <strong>Generate Access Token</strong>. A Facebook window opens. Click <strong>Continue</strong>. <strong>When it asks which Pages to allow, tick your Page</strong> (and your Instagram account, if it's listed). This is the step people most often miss. Then click <strong>Save</strong> / <strong>Done</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:247
+msgid "Back in Graph API Explorer, the <strong>Access Token</strong> box at the top now has a long code starting with <code>EAA</code>. Click inside it, select all, and copy it."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:249
+#, php-format
+msgid "Within the hour (this token is temporary), open the <a href=\"%s\">Connections</a> tab → Facebook & Instagram → step 2. Paste it and click <strong>Find my Pages</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:250
+msgid "Pick your Page from the list and click <strong>Connect this Page</strong>. Done — the saved Page token doesn't expire. If your Instagram account is linked to that Page, it's connected at the same time."
+msgstr ""
+
+#: includes/admin/guide.php:253
+msgid "<strong>Later on:</strong> if you change your Facebook password or remove the app from your Facebook settings, the connection stops. Just repeat Part 2."
+msgstr ""
+
+#: includes/admin/guide.php:260
+msgid "About 10 minutes"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:263
+#, php-format
+msgid "An Instagram <strong>professional</strong> account (Business or Creator — switching is free), linked to your Facebook Page. Instagram goes through Facebook, so do the <a href=\"%s\">Facebook</a> steps first."
+msgstr ""
+
+#: includes/admin/guide.php:265
+msgid "Part 1: Get Instagram ready"
+msgstr ""
+
+#: includes/admin/guide.php:268
+msgid "In the Instagram app, go to your profile, tap the menu <strong>☰</strong>, then <strong>Settings</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:269
+msgid "Tap <strong>Account type and tools</strong> → <strong>Switch to professional account</strong>, and choose <strong>Creator</strong> or <strong>Business</strong>. (Already professional? Skip this.)"
+msgstr ""
+
+#: includes/admin/guide.php:270
+msgid "Link it to your Facebook Page: on your Instagram profile tap <strong>Edit profile</strong> → <strong>Page</strong> (or \"Connect or create\") and choose your Page. You can also do it from your Facebook Page: <strong>Settings</strong> → <strong>Linked accounts</strong> → <strong>Instagram</strong> → <strong>Connect</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:273
+msgid "Part 2: Connect it here"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:277
+#, php-format
+msgid "Make a new token as in <a href=\"%s\">Facebook, Part 2</a>. Include <code>instagram_basic</code> and <code>instagram_content_publish</code>, and when Facebook asks, tick your Instagram account as well as your Page."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:279
+#, php-format
+msgid "On the <a href=\"%s\">Connections</a> tab, paste it into Facebook & Instagram → step 2 and click <strong>Find my Pages</strong>. Your Page should now say <strong>Instagram: @yourname</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:280
+msgid "Click <strong>Connect this Page</strong>, then try <strong>Send a test post to Instagram</strong>. It posts a simple picture with your site's name."
+msgstr ""
+
+#: includes/admin/guide.php:283
+msgid "<strong>Instagram is different:</strong> every post needs a picture, and links in captions can't be clicked. Instagram also downloads the picture from your site, so your site must be public on the internet — not a local test site, behind a password, or in maintenance mode."
+msgstr ""
+
+#: includes/admin/guide.php:290
+msgid "About 2 minutes"
+msgstr ""
+
+#: includes/admin/guide.php:291
+msgid "A Discord server where you're the owner, or have the <strong>Manage Webhooks</strong> permission. A <strong>webhook</strong> is a private address that lets this site post into one channel — there's no bot to install."
+msgstr ""
+
+#: includes/admin/guide.php:294
+msgid "Open Discord (the app, or <a href=\"https://discord.com/app\" target=\"_blank\" rel=\"noopener\">discord.com/app</a>) and go to your server."
+msgstr ""
+
+#: includes/admin/guide.php:295
+msgid "Hover over the channel you want posts in — for example <em>#announcements</em> — and click the <strong>gear</strong> next to it (Edit Channel)."
+msgstr ""
+
+#: includes/admin/guide.php:296
+msgid "On the left, click <strong>Integrations</strong>. Then click <strong>Webhooks</strong> (or <strong>Create Webhook</strong>)."
+msgstr ""
+
+#: includes/admin/guide.php:297
+msgid "Click <strong>New Webhook</strong>. Discord gives it a funny name — click it to change the name and picture to your site's, if you like. Check that <strong>Channel</strong> shows the right channel."
+msgstr ""
+
+#: includes/admin/guide.php:298
+msgid "Click <strong>Copy Webhook URL</strong>. If a bar appears at the bottom, click <strong>Save Changes</strong>."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:300
+#, php-format
+msgid "Come back here and open the <a href=\"%s\">Connections</a> tab. Paste it into <strong>Webhook URL</strong> in the Discord box and click <strong>Save</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:301
+msgid "Open <strong>Send a test post</strong> and click <strong>Post it</strong>. It should show up in your channel within a second or two. Done!"
+msgstr ""
+
+#: includes/admin/guide.php:304
+msgid "<strong>Keep the webhook URL private</strong> — anyone who has it can post in that channel. If it ever leaks, delete the webhook in Discord and make a new one. Discord posts can be up to 2,000 characters."
+msgstr ""
+
+#: includes/admin/guide.php:311
+msgid "Recommended"
+msgstr ""
+
+#: includes/admin/guide.php:311
+msgid "About 5 minutes"
+msgstr ""
+
+#: includes/admin/guide.php:312
+msgid "Access to your web hosting control panel (cPanel, Site Tools, hPanel, Plesk…). Not sure? Your host's support can do this for you — ask them to <strong>\"run wp-cron.php every 5 minutes\"</strong>."
+msgstr ""
+
+#: includes/admin/guide.php:313
+msgid "WordPress has a built-in scheduler, but on most sites it only runs when someone visits. On a quiet site, a post scheduled for 8:00 might not go out until the next visitor shows up. A \"cron job\" on your hosting fixes that by waking WordPress up every few minutes."
+msgstr ""
+
+#: includes/admin/guide.php:316
+msgid "Log in to your hosting control panel and look for <strong>Cron Jobs</strong> (sometimes under \"Advanced\" or \"Devs\")."
+msgstr ""
+
+#: includes/admin/guide.php:317
+msgid "Add a new cron job that runs <strong>every 5 minutes</strong>. If it asks for a timing line, use: <code>*/5 * * * *</code>"
+msgstr ""
+
+#: includes/admin/guide.php:318
+msgid "For the command, copy and paste this line — it's already filled in with your site's address:"
+msgstr ""
+
+#: includes/admin/guide.php:319
+msgid "Save it. After about 10 minutes, open the <strong>Status</strong> tab: \"Scheduler\" should show a green check."
+msgstr ""
+
+#: includes/admin/guide.php:322
+msgid "<strong>Optional:</strong> once the cron job works, you can tell WordPress to rely on it by adding <code>define( 'DISABLE_WP_CRON', true );</code> to <code>wp-config.php</code>, above the line that says \"That's all, stop editing\". Skip this if you're not comfortable editing that file."
+msgstr ""
+
+#: includes/admin/guide.php:323
+msgid "Check the Status tab"
+msgstr ""
+
+#: includes/admin/guide.php:331
+msgid "Bluesky says it \"didn't accept the handle or app password\""
+msgstr ""
+
+#: includes/admin/guide.php:331
+msgid "Check the handle for typos (yourname.bsky.social — you don't need the @). Make sure you pasted the <strong>app password</strong>, not your normal password. When in doubt, make a new app password and paste that."
+msgstr ""
+
+#: includes/admin/guide.php:332
+msgid "Discord says the webhook \"doesn't exist\""
+msgstr ""
+
+#: includes/admin/guide.php:332
+msgid "The webhook was deleted in Discord, or only part of the address was copied. Use the <strong>Copy Webhook URL</strong> button again and paste the whole thing."
+msgstr ""
+
+#: includes/admin/guide.php:333
+msgid "X says the keys weren't accepted (401)"
+msgstr ""
+
+#: includes/admin/guide.php:333
+msgid "One of the four keys is incomplete, or the Access Token was made before you switched the app to <strong>Read and write</strong>. Generate a new Access Token and Secret and paste them again."
+msgstr ""
+
+#: includes/admin/guide.php:334
+msgid "X says no credits / payment required (402)"
+msgstr ""
+
+#: includes/admin/guide.php:334
+msgid "Your X API credits ran out. Add more in the X developer console (console.x.com) under Billing or Credits."
+msgstr ""
+
+#: includes/admin/guide.php:335
+msgid "Facebook: \"No Facebook Pages came back\""
+msgstr ""
+
+#: includes/admin/guide.php:335
+msgid "When Facebook asked which Pages to allow, your Page wasn't ticked. In Graph API Explorer, generate a new token and tick your Page this time."
+msgstr ""
+
+#: includes/admin/guide.php:336
+msgid "Facebook: \"the token has expired\""
+msgstr ""
+
+#: includes/admin/guide.php:336
+msgid "Tokens from Graph API Explorer only last about an hour. Make a new one and paste it straight away — once connected, the saved Page token doesn't expire."
+msgstr ""
+
+#: includes/admin/guide.php:337
+msgid "Instagram isn't found, or \"not linked to this Page\""
+msgstr ""
+
+#: includes/admin/guide.php:337
+msgid "Check the Instagram account is a professional account and linked to the same Facebook Page, and that the token included <code>instagram_basic</code> and <code>instagram_content_publish</code>. Then paste a new token."
+msgstr ""
+
+#: includes/admin/guide.php:338
+msgid "Instagram \"couldn't download the picture\""
+msgstr ""
+
+#: includes/admin/guide.php:338
+msgid "Instagram fetches the picture from your site, so the site has to be public. Local test sites, password-protected sites and maintenance mode block it."
+msgstr ""
+
+#: includes/admin/guide.php:339
+msgid "\"cURL error 28\" or \"couldn't connect\""
+msgstr ""
+
+#: includes/admin/guide.php:339
+msgid "Your site couldn't reach the platform. Try again in a minute. If it keeps happening, a security plugin or your host may be blocking outgoing connections — the <strong>Status</strong> tab has a check for this."
+msgstr ""
+
+#: includes/admin/guide.php:340
+msgid "Scheduled posts go out late"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:340
+#, php-format
+msgid "Set up the cron job on the <a href=\"%s\">Posting on time</a> tab."
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:341
+msgid "Something else"
+msgstr ""
+
+#. translators: %s: link
+#: includes/admin/guide.php:341
+msgid "Open the <strong>Status</strong> tab and click <strong>Run checks again</strong>. Anything red explains what's wrong and how to fix it."
+msgstr ""
+
+#: includes/class-apss-auto.php:128
+msgid "The post was deleted."
+msgstr ""
+
+#: includes/class-apss-auto.php:131
+msgid "Auto-share is turned off."
+msgstr ""
+
+#: includes/class-apss-auto.php:134
+msgid "Auto-share is off for this type of content."
+msgstr ""
+
+#: includes/class-apss-auto.php:137
+msgid "The post is password protected."
+msgstr ""
+
+#: includes/class-apss-auto.php:141
+msgid "\"Don't share\" was chosen for this post."
+msgstr ""
+
+#: includes/class-apss-auto.php:147
+msgid "Posts are only shared when \"Share\" is chosen in the post's \"Share on social\" box."
+msgstr ""
+
+#: includes/class-apss-auto.php:152
+msgid "The post isn't in one of the categories picked for auto-share."
+msgstr ""
+
+#: includes/class-apss-auto.php:155
+msgid "The post is in a category that's left out of auto-share."
+msgstr ""
+
+#: includes/class-apss-auto.php:205
+msgid "Only published posts can be shared."
+msgstr ""
+
+#: includes/class-apss-auto.php:209
+msgid "Nothing is connected yet. Connect a platform on the Connections tab first."
+msgstr ""
+
+#: includes/class-apss-auto.php:240
+msgid "Not shared: the post was deleted."
+msgstr ""
+
+#: includes/class-apss-auto.php:243
+msgid "Not shared: the post isn't published anymore."
+msgstr ""
+
+#: includes/class-apss-auto.php:248
+msgid "Not shared:"
+msgstr ""
+
+#: includes/class-apss-auto.php:254
+msgid "Not shared: none of this post's platforms are connected."
+msgstr ""
+
+#: includes/class-apss-auto.php:287
+msgid "Skipped: Instagram needs a picture and this post has no featured image."
+msgstr ""
+
+#: includes/class-apss-images.php:35
+msgid "The picture couldn't be found in the Media Library (was it deleted?)."
+msgstr ""
+
+#: includes/class-apss-images.php:39
+msgid "Only JPG, PNG, GIF and WebP pictures can be posted."
+msgstr ""
+
+#: includes/class-apss-images.php:125
+msgid "Test post"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:85
+msgid "Give it a name, like \"hockey\" or \"signature\"."
+msgstr ""
+
+#. translators: %s: placeholder
+#: includes/class-apss-placeholders.php:89
+#, php-format
+msgid "{%s} is already a built-in placeholder. Pick another name."
+msgstr ""
+
+#. translators: %s: name
+#: includes/class-apss-placeholders.php:93
+#, php-format
+msgid "There's already one called \"%s\". Pick another name, or change that one."
+msgstr ""
+
+#: includes/class-apss-placeholders.php:98
+msgid "Add at least one hashtag."
+msgstr ""
+
+#: includes/class-apss-placeholders.php:107
+msgid "Write the text it should be replaced with."
+msgstr ""
+
+#: includes/class-apss-placeholders.php:124
+msgid "Your site's name"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:125
+msgid "Today's date (for auto-shared posts: the date the post was published)"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:126
+msgid "The day of the week, like Monday"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:127
+msgid "The month, like November"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:128
+msgid "The year"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:135
+msgid "The post's title"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:136
+msgid "A short summary (the excerpt, or the start of the post). Shortened automatically to fit."
+msgstr ""
+
+#: includes/class-apss-placeholders.php:137
+msgid "The author's name"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:138
+msgid "The post's first category"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:139
+msgid "The post's WordPress tags as hashtags (up to 5)"
+msgstr ""
+
+#: includes/class-apss-placeholders.php:140
+msgid "The link to the post (it's added at the end anyway if you leave this out)"
+msgstr ""
+
+#: includes/class-apss-platforms.php:36
+msgid "X charges for every post from your API credits."
+msgstr ""
+
+#. translators: %s: platform name
+#: includes/class-apss-platforms.php:80
+#, php-format
+msgid "%s isn't set up yet. Fill in its details and save first."
+msgstr ""
+
+#: includes/class-apss-platforms.php:100
+msgid "This platform isn't connected."
+msgstr ""
+
+#. translators: 1: platform, 2: characters, 3: limit
+#: includes/class-apss-platforms.php:105
+#, php-format
+msgid "Too long for %1$s: %2$d characters (the limit is %3$d)."
+msgstr ""
+
+#: includes/class-apss-queue.php:79
+msgid "Every minute (AxiomSoftware Autopost and Share Scheduler)"
+msgstr ""
+
+#: includes/class-apss-queue.php:132
+msgid "Pick at least one place to post to."
+msgstr ""
+
+#: includes/class-apss-queue.php:149
+msgid "That link doesn't look like a web address. It should look like https://example.com/page"
+msgstr ""
+
+#. translators: %s: placeholders
+#: includes/class-apss-queue.php:169
+#, php-format
+msgid "These placeholders don't exist: %s. Check the spelling on the Hashtags & Placeholders page."
+msgstr ""
+
+#. translators: %s: platform
+#: includes/class-apss-queue.php:183
+#, php-format
+msgid "%s: write something or add a picture."
+msgstr ""
+
+#: includes/class-apss-queue.php:186
+msgid "Instagram: posts need a picture. Add one, or untick Instagram."
+msgstr ""
+
+#. translators: 1: platform, 2: characters, 3: limit
+#: includes/class-apss-queue.php:191
+#, php-format
+msgid "%1$s: %2$d characters, but the limit is %3$d. Shorten it, or write a shorter version just for %1$s."
+msgstr ""
+
+#: includes/class-apss-queue.php:224
+msgid "Couldn't save the post:"
+msgstr ""
+
+#: includes/class-apss-queue.php:236
+msgid "That post has already gone out, so it can't be changed."
+msgstr ""
+
+#: includes/class-apss-queue.php:422
+msgid "Not connected — connect it on the Connections tab."
+msgstr ""
+
+#: includes/class-apss-status.php:26
+msgid "Every 5 minutes (AxiomSoftware Autopost and Share Scheduler)"
+msgstr ""
+
+#: includes/class-apss-status.php:59
+msgid "PHP version"
+msgstr ""
+
+#: includes/class-apss-status.php:62
+msgid "This plugin needs PHP 7.4 or newer. Your web host can switch it in their control panel (look for \"PHP Manager\" or \"PHP version\")."
+msgstr ""
+
+#: includes/class-apss-status.php:66
+msgid "WordPress version"
+msgstr ""
+
+#: includes/class-apss-status.php:69
+msgid "Update WordPress (Dashboard → Updates)."
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-apss-status.php:78
+#: includes/class-apss-status.php:80
+#: includes/class-apss-status.php:83
+msgid "Scheduler (WP-Cron)"
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-apss-status.php:78
+#, php-format
+msgid "Working — last ran %s ago."
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-apss-status.php:78
+msgid "WP-Cron is turned off in wp-config.php but a server cron job is running it. Good."
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-apss-status.php:78
+msgid "Tip: on low-traffic sites WordPress only runs scheduled jobs when someone visits. For posts exactly on time, add a server cron job (see the Setup tab)."
+msgstr ""
+
+#: includes/class-apss-status.php:80
+msgid "Not checked yet — come back in about 10 minutes."
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-apss-status.php:85
+#, php-format
+msgid "Last ran %s ago."
+msgstr ""
+
+#. translators: %s: time ago
+#: includes/class-apss-status.php:85
+msgid "Hasn't run yet."
+msgstr ""
+
+#: includes/class-apss-status.php:87
+msgid "WP-Cron is turned off in wp-config.php (DISABLE_WP_CRON) and no server cron job is running it, so scheduled posts won't go out. Add a server cron job (see the Setup tab)."
+msgstr ""
+
+#: includes/class-apss-status.php:88
+msgid "WordPress's scheduler isn't running, so scheduled posts would be late. Add a server cron job (see the Setup tab), or ask your host whether \"loopback requests\" are blocked."
+msgstr ""
+
+#: includes/class-apss-status.php:98
+msgid "Late posts"
+msgstr ""
+
+#. translators: %d: number of posts
+#: includes/class-apss-status.php:101
+#, php-format
+msgid "%d scheduled post is more than 15 minutes late."
+msgid_plural "%d scheduled posts are more than 15 minutes late."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-apss-status.php:102
+msgid "The scheduler isn't running often enough. Set up the cron job on Setup → Posting on time. You can also open the Queue and click \"Post now\"."
+msgstr ""
+
+#: includes/class-apss-status.php:111
+msgid "Time zone"
+msgstr ""
+
+#: includes/class-apss-status.php:114
+msgid "Your site uses a fixed offset (like UTC-5), which doesn't change for daylight saving time, so scheduled posts can be an hour off half the year. Pick your city in Settings → General → Timezone."
+msgstr ""
+
+#: includes/class-apss-status.php:120
+msgid "Image tools (PHP GD)"
+msgstr ""
+
+#: includes/class-apss-status.php:122
+msgid "Available"
+msgstr ""
+
+#: includes/class-apss-status.php:122
+msgid "Missing"
+msgstr ""
+
+#: includes/class-apss-status.php:123
+msgid "Needed for resizing images before they're posted. Ask your host to turn on the PHP \"GD\" extension with FreeType."
+msgstr ""
+
+#: includes/class-apss-status.php:128
+msgid "Password encryption"
+msgstr ""
+
+#: includes/class-apss-status.php:130
+msgid "On — passwords and keys are saved encrypted."
+msgstr ""
+
+#: includes/class-apss-status.php:130
+msgid "Off"
+msgstr ""
+
+#: includes/class-apss-status.php:131
+msgid "Your server is missing PHP's OpenSSL extension, so passwords are saved without encryption. Ask your host to turn on OpenSSL."
+msgstr ""
+
+#: includes/class-apss-status.php:138
+msgid "Reaching the internet"
+msgstr ""
+
+#: includes/class-apss-status.php:140
+msgid "Your site can reach outside services."
+msgstr ""
+
+#: includes/class-apss-status.php:140
+msgid "No answer."
+msgstr ""
+
+#: includes/class-apss-status.php:141
+msgid "Your site couldn't connect out to the internet. A security plugin or your host's firewall may be blocking outgoing connections — ask your host to allow them."
+msgstr ""
+
+#: includes/class-apss-status.php:150
+msgid "Public site (for Instagram)"
+msgstr ""
+
+#: includes/class-apss-status.php:153
+msgid "This looks like a local or private test site. Instagram downloads pictures from your site, so Instagram posts won't work until the site is on the public internet."
+msgstr ""
+
+#: includes/class-apss-status.php:163
+msgid "Connected platforms"
+msgstr ""
+
+#. translators: %d: number
+#: includes/class-apss-status.php:166
+#, php-format
+msgid "%d connected"
+msgid_plural "%d connected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-apss-status.php:167
+msgid "Connect at least one platform on the Connections page."
+msgstr ""
+
+#: includes/class-apss-temp.php:43
+msgid "Couldn't create a temporary folder in wp-content/uploads. Check that uploads folder can be written to."
+msgstr ""
+
+#: includes/class-apss-temp.php:48
+msgid "Couldn't write a temporary picture."
+msgstr ""
+
+#: includes/platforms/class-apss-bluesky.php:47
+msgid "Bluesky sign-in"
+msgstr ""
+
+#: includes/platforms/class-apss-bluesky.php:58
+msgid "Bluesky didn't accept the handle or app password. Check the handle (like yourname.bsky.social) and create a new app password if needed (see the Setup tab)."
+msgstr ""
+
+#: includes/platforms/class-apss-bluesky.php:61
+msgid "Bluesky says too many sign-ins in a short time. Wait a few minutes and try again."
+msgstr ""
+
+#. translators: %s: account name, like a Bluesky handle or X username
+#: includes/platforms/class-apss-bluesky.php:72
+#: includes/platforms/class-apss-meta.php:276
+#: includes/platforms/class-apss-x.php:82
+#, php-format
+msgid "Connected as @%s"
+msgstr ""
+
+#: includes/platforms/class-apss-bluesky.php:88
+msgid "Bluesky picture upload"
+msgstr ""
+
+#: includes/platforms/class-apss-bluesky.php:196
+msgid "Bluesky post"
+msgstr ""
+
+#: includes/platforms/class-apss-discord.php:30
+msgid "Discord"
+msgstr ""
+
+#: includes/platforms/class-apss-discord.php:33
+msgid "Discord says this webhook doesn't exist (it may have been deleted). Copy the webhook URL again from Discord (see the Setup tab)."
+msgstr ""
+
+#. translators: %s: webhook name
+#: includes/platforms/class-apss-discord.php:38
+#, php-format
+msgid "Connected to webhook \"%s\""
+msgstr ""
+
+#: includes/platforms/class-apss-discord.php:85
+msgid "Discord post"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:48
+msgid "That Meta token has expired. Tokens from Graph API Explorer only last about an hour — make a new one and paste it right away (see the Setup tab)."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:51
+msgid "Meta didn't recognize that token. Copy the whole \"Access Token\" from Graph API Explorer and paste it again."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:54
+msgid "Meta didn't accept the App ID or App Secret. Copy them again from your app's Settings → Basic page."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:57
+msgid "The token is missing a permission. In Graph API Explorer, add every permission listed in the Setup tab, generate a new token, and make sure you tick your Page when Facebook asks."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:76
+msgid "Paste the token from Graph API Explorer first."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:86
+msgid "Meta token"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:98
+msgid "Finding your Pages"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:105
+msgid "No Facebook Pages came back with that token. When Facebook asked which Pages to allow, your Page has to be ticked. Generate a new token, tick your Page, and paste it again."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:126
+msgid "That list has expired. Paste the token again to find your Pages."
+msgstr ""
+
+#. translators: %s: Page name
+#: includes/platforms/class-apss-meta.php:140
+#, php-format
+msgid "Facebook Page \"%s\" connected."
+msgstr ""
+
+#. translators: %s: Instagram username
+#: includes/platforms/class-apss-meta.php:143
+#, php-format
+msgid "Instagram @%s connected too."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:144
+msgid "No Instagram account is linked to this Page yet (see the Instagram page on the Setup tab)."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:171
+msgid "Token check"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:177
+msgid "The saved Page token no longer works — connect again."
+msgstr ""
+
+#. translators: %s: date
+#: includes/platforms/class-apss-meta.php:181
+#, php-format
+msgid "Token expires %s."
+msgstr ""
+
+#. translators: %s: date
+#: includes/platforms/class-apss-meta.php:181
+msgid "Token never expires."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:194
+msgid "Facebook"
+msgstr ""
+
+#. translators: %s: Page name
+#: includes/platforms/class-apss-meta.php:199
+#, php-format
+msgid "Connected to the Page \"%s\"."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:235
+msgid "Facebook photo post"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:249
+msgid "Facebook post"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:271
+msgid "Instagram"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:291
+msgid "Instagram posts need a picture, and none could be made (the PHP image tools are missing — see the Status tab)."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:309
+msgid "Instagram upload"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:313
+msgid "Instagram couldn't download the picture from your site. Your site has to be reachable from the internet (not a local or password-protected test site)."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:320
+msgid "Instagram status"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:327
+msgid "Instagram couldn't process the picture."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:333
+msgid "Instagram took too long to process the picture. Try again in a few minutes."
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:335
+msgid "Instagram publish"
+msgstr ""
+
+#: includes/platforms/class-apss-meta.php:340
+msgid "Instagram link"
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:61
+msgid "X didn't accept the keys. Check all four were copied completely (no spaces). If you changed the app to \"Read and write\" after making the Access Token, make a new Access Token and Secret (see the Setup tab)."
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:64
+msgid "X says your account has no API credits left. Add credits in the X developer console (console.x.com), then try again."
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:67
+msgid "X refused the post (403). Usually the app is still \"Read only\": set it to \"Read and write\", then make a new Access Token and Secret. X also refuses exact duplicate posts."
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:70
+msgid "X says too many requests right now. Wait 15 minutes and try again."
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:77
+msgid "X sign-in"
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:112
+msgid "X picture upload"
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:119
+msgid "X accepted the picture but didn't say where it went. Try again."
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:139
+msgid "X alt text"
+msgstr ""
+
+#: includes/platforms/class-apss-x.php:166
+msgid "X post"
+msgstr ""
